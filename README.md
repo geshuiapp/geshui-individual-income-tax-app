@@ -8,9 +8,10 @@
 
 ## 入口
 
+- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.0>
 - **在线预览与下载页**：<https://geshuiapp.github.io/geshui2027/>
-- **主仓库（说明、Release、安装包、手册）**：<https://github.com/geshuiapp/geshui2027>
-- **V2.1.0 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.0>
+- **主仓库（完整说明与 Release）**：<https://github.com/geshuiapp/geshui2027>
+- **主仓库 V2.1.0 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.0>
 - **Gitee 镜像（说明与截图）**：<https://gitee.com/geshuiapp/geshui2027>
 - **2026 历史归档**：<https://github.com/geshuiapp/geshui2026>
 
@@ -21,9 +22,19 @@
 - **本地存储**：录入的数据只在本机，换机或卸载即清空；只有激活、试用、反馈会联网。
 - **算给你看**：按公开口径计算应纳税额与扣除，结果仅作参考。
 
+## 下载
+
+本仓库 Release 与主仓库 Release 是同一版本，附件内容一致：
+
+- `geshui_v2.1.0.apk`（约 111 MB，直接安装）
+- `Geshui-2.1.0-APK.7z`（约 40 MB，网络慢可优先下这个）
+- `geshui_manual_v2.1.0.pdf`（使用手册）
+
+APK 校验值 SHA256：`CFB6F0AA65D3A43CDDBD5E8F761C706526BE95B6AF0065CCF68B817E7C6AEDD0`
+
 ## 说明
 
-- 本仓库只是入口索引页，不存放 APK；安装包与使用手册统一放在主仓库 Release。
+- 安装包与使用手册在本仓库 Release 和主仓库 Release 各放一份，版本相同，任选其一即可。
 - 与国家税务总局、各级税务机关、电子税务局及任何政府平台没有隶属、合作、授权或认证关系。
 - 请勿在非官方工具中填写真实身份证号、银行卡号、纳税人识别号等敏感信息。
 - Android 7.0 及以上可用；仅提供 Android 版本，不考虑 iOS。
