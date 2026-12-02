@@ -1,6 +1,8 @@
-# 个人所得税 App 界面复刻（V2.1.0）
+# 个人所得税 App 界面复刻（V2.1.1）
 
 > 按个人所得税 App 的界面与操作顺序做的 Android 本地练习工具：个人信息、任职受雇、收入流水、收入纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区都可以自己填，用来练习资料录入和核对。数据只存本机，不连接税务系统，不提供报税 / 申报流程。个人独立开发，非官方，不能替代官方办税渠道。
+
+**V2.1.1 更新至官方最新版复刻**：收入卡三页按官方最新界面逐元素对齐，收入纳税明细支持个人所得税与增值税多选、合计区随勾选在两行与四行间切换；增值税两行长按可手动改数，个税两行长按可查看数据来源；主色统一为官方蓝，启动页跳转更顺。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -8,10 +10,10 @@
 
 ## 入口
 
-- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.0>
+- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.1>
 - **在线预览与下载页**：<https://geshuiapp.github.io/geshui2027/>
 - **主仓库（完整说明与 Release）**：<https://github.com/geshuiapp/geshui2027>
-- **主仓库 V2.1.0 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.0>
+- **主仓库 V2.1.1 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.1>
 - **Gitee 镜像（说明与截图）**：<https://gitee.com/geshuiapp/geshui2027>
 - **2026 历史归档**：<https://github.com/geshuiapp/geshui2026>
 
@@ -24,17 +26,18 @@
 
 ## 下载
 
-本仓库 Release 与主仓库 Release 是同一版本，附件内容一致：
+本仓库 Release 与主仓库 Release 的 APK 是同一构建：
 
-- `geshui_v2.1.0.apk`（约 111 MB，直接安装）
-- `Geshui-2.1.0-APK.7z`（约 40 MB，网络慢可优先下这个）
-- `geshui_manual_v2.1.0.pdf`（使用手册）
+- `geshui_v2.1.1.apk`（约 111 MB，直接安装）
+- `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.1 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
 
-APK 校验值 SHA256：`CFB6F0AA65D3A43CDDBD5E8F761C706526BE95B6AF0065CCF68B817E7C6AEDD0`
+APK 校验值 SHA256：`582FA4208E4DFC1F1A043AC5E982BE08ECCE5479DF40914A4BB8DC99F7722972`
+
+版本号 `2.1.1`、versionCode `38`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
 
 ## 说明
 
-- 安装包与使用手册在本仓库 Release 和主仓库 Release 各放一份，版本相同，任选其一即可。
+- 安装包在本仓库 Release 和主仓库 Release 各放一份，版本相同，任选其一即可。
 - 与国家税务总局、各级税务机关、电子税务局及任何政府平台没有隶属、合作、授权或认证关系。
 - 请勿在非官方工具中填写真实身份证号、银行卡号、纳税人识别号等敏感信息。
 - Android 7.0 及以上可用；仅提供 Android 版本，不考虑 iOS。
