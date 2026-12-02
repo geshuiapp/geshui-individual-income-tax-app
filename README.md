@@ -30,6 +30,7 @@
 
 - `geshui_v2.1.1.apk`（约 111 MB，直接安装）
 - `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.1 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
+- `Geshui-2.1.1-APK.7z`（同一 APK 的 7z 压缩包，约 40 MB，解压即得 APK）：蓝奏云 <https://wwbtq.lanzoub.com/ii0CY4i4wx4b> 提取码 `7nkf`
 
 APK 校验值 SHA256：`582FA4208E4DFC1F1A043AC5E982BE08ECCE5479DF40914A4BB8DC99F7722972`
 
