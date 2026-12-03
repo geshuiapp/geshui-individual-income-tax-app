@@ -28,11 +28,11 @@
 
 本仓库 Release 与主仓库 Release 的 APK 是同一构建：
 
-- `geshui_v2.1.1.apk`（约 111 MB，直接安装）
+- `geshui_v2.1.1.apk`（约 111.1 MB，直接安装）
 - `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.1 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
-- `Geshui-2.1.1-APK.7z`（同一 APK 的 7z 压缩包，约 40 MB，解压即得 APK）：蓝奏云 <https://wwbtq.lanzoub.com/ii0CY4i4wx4b> 提取码 `7nkf`
+- `Geshui-2.1.1-APK.7z`（同一 APK 的 7z 压缩包，约 39.6 MB，解压即得 APK）：蓝奏云 <https://wwbxj.lanzoul.com/ifxpV4i9i8be> 提取码 `7pqg`
 
-APK 校验值 SHA256：`582FA4208E4DFC1F1A043AC5E982BE08ECCE5479DF40914A4BB8DC99F7722972`
+APK 校验值 SHA256：`F8DE90F4A8BDC8053F30B07583D247972A93A7273B6979A2EE6C75A0AC1C24AB`
 
 版本号 `2.1.1`、versionCode `38`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
 
