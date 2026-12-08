@@ -1,8 +1,8 @@
-# 个人所得税 App 界面复刻（V2.1.4）
+# 个人所得税 App 界面复刻（V2.1.5）
 
 > 按个人所得税 App 的界面与操作顺序做的 Android 本地练习工具：个人信息、任职受雇、收入流水、收入纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区都可以自己填，用来练习资料录入和核对。数据只存本机，不连接税务系统，不提供报税 / 申报流程。个人独立开发，非官方，不能替代官方办税渠道。
 
-**V2.1.4 交互修正**：家庭成员、银行卡两页改为单击直接改数字（姓名、关系、18 位证件号、银行名、卡号），删除改为只有长按才弹确认，避免滑动列表误触；其余功能与 2.1.3 一致。
+**V2.1.5 入口修复**：我的页「家庭成员」「银行卡」单击进列表页（原来只弹改数量小窗，等于没有入口），长按仍是改数量；两页底部补回「＋ 添加」；列表卡片单击直接改数字、长按才删。其余功能与 2.1.4 一致。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -10,11 +10,12 @@
 
 ## 入口
 
-- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.4>
+- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.5>
 - **在线预览与下载页**：<https://geshuiapp.github.io/geshui2027/>
 - **主仓库（完整说明与 Release）**：<https://github.com/geshuiapp/geshui2027>
-- **主仓库 V2.1.4 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.4>
+- **主仓库 V2.1.5 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.5>
 - **Gitee 镜像（说明与截图）**：<https://gitee.com/geshuiapp/geshui2027>
+- **Gitee V2.1.5 发布页**：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v2.1.5>
 - **2026 历史归档**：<https://github.com/geshuiapp/geshui2026>
 
 ## 这个复刻版能做什么
@@ -28,13 +29,13 @@
 
 本仓库 Release 与主仓库 Release 的 APK 是同一构建：
 
-- `geshui_v2.1.4.apk`（约 111.4 MB，直接安装）
-- `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.4 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
-- `Geshui-2.1.4-APK.7z`（同一 APK 的 7z 压缩包，约 39.9 MB，解压即得 APK）：蓝奏云 <https://wwbtq.lanzoub.com/i14fz4iy3tze> 提取码 `0000`
+- `geshui_v2.1.5.apk`（约 111.4 MB，直接安装）
+- `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.5 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
+- `Geshui-2.1.5-APK.7z`（同一 APK 的 7z 压缩包，约 39.9 MB，解压即得 APK）：<https://github.com/geshuiapp/geshui2027/releases/download/v2.1.5/Geshui-2.1.5-APK.7z>
 
-APK 校验值 SHA256：`E0EE45459128B30EFA20C03F84056CC884B235DB96F32B9C11DCA1A15B1E0016`
+APK 校验值 SHA256：`985333329E7E2911CFE4053791018F1A00776A50FE4C2AE7D7AFE6281011103E`
 
-版本号 `2.1.4`、versionCode `41`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
+版本号 `2.1.5`、versionCode `42`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
 
 ## 说明
 
