@@ -1,8 +1,8 @@
-# 个人所得税 App 界面复刻（V2.1.5）
+# 个人所得税 App 界面复刻（V2.1.8）
 
 > 按个人所得税 App 的界面与操作顺序做的 Android 本地练习工具：个人信息、任职受雇、收入流水、收入纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区都可以自己填，用来练习资料录入和核对。数据只存本机，不连接税务系统，不提供报税 / 申报流程。个人独立开发，非官方，不能替代官方办税渠道。
 
-**V2.1.5 入口修复**：我的页「家庭成员」「银行卡」单击进列表页（原来只弹改数量小窗，等于没有入口），长按仍是改数量；两页底部补回「＋ 添加」；列表卡片单击直接改数字、长按才删。其余功能与 2.1.4 一致。
+**当前版本 2.1.8（versionCode 45）**：本仓库已同步主仓库 2.1.8 正式版安装包。2.1.6～2.1.8 为连续修复版本，逐版改动见主仓库各 Release 页面。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -10,12 +10,11 @@
 
 ## 入口
 
-- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.5>
+- **本仓库 APK 下载**：<https://github.com/geshuiapp/geshui-individual-income-tax-app/releases/tag/v2.1.8>
 - **在线预览与下载页**：<https://geshuiapp.github.io/geshui2027/>
 - **主仓库（完整说明与 Release）**：<https://github.com/geshuiapp/geshui2027>
-- **主仓库 V2.1.5 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.5>
+- **主仓库 V2.1.8 发布页**：<https://github.com/geshuiapp/geshui2027/releases/tag/v2.1.8>
 - **Gitee 镜像（说明与截图）**：<https://gitee.com/geshuiapp/geshui2027>
-- **Gitee V2.1.5 发布页**：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v2.1.5>
 - **2026 历史归档**：<https://github.com/geshuiapp/geshui2026>
 
 ## 这个复刻版能做什么
@@ -29,13 +28,16 @@
 
 本仓库 Release 与主仓库 Release 的 APK 是同一构建：
 
-- `geshui_v2.1.5.apk`（约 111.4 MB，直接安装）
-- `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写；2.1.5 的界面差异见发布说明，位于主仓库 v2.1.0 Release）
-- `Geshui-2.1.5-APK.7z`（同一 APK 的 7z 压缩包，约 39.9 MB，解压即得 APK）：蓝奏云 <https://wwbtq.lanzoub.com/i1knV4iyf1oh> 提取码 `0000`
+- `geshui_v2.1.8.apk`（约 111.4 MB，直接安装）
+- `geshui_manual_v2.1.0.pdf`（使用手册，随 2.1.0 版编写，后续版本界面差异见各版本发布说明）
+- `Geshui-2.1.8-APK.7z`（同一 APK 的 7z 压缩包，约 40.1 MB，解压即得 APK）：蓝奏云 <https://wwbtq.lanzoub.com/ik43z4jatthe> 提取码 `8888`
 
-APK 校验值 SHA256：`985333329E7E2911CFE4053791018F1A00776A50FE4C2AE7D7AFE6281011103E`
+校验值：
 
-版本号 `2.1.5`、versionCode `42`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
+- APK SHA256：`735F1E3391C91B0B9407D09A890827DD378828462893FA3D514CAEC376F7E487`
+- 7z SHA256：`0608E9EB44655BDB8658A2E819FC19A6184EC1EE52EAB0FC446F3D1187022DDE`
+
+版本号 `2.1.8`、versionCode `45`，包名不变，可直接覆盖升级，登录状态与本机数据保留。
 
 ## 说明
 
